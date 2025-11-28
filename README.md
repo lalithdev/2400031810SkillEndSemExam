@@ -15,3 +15,14 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 "# 2400031810SkillEndSemExam" 
+
+
+
+
+
+git init
+git add .
+git commit -m "Add UserCard component for Skill In Lab"
+git branch -M main
+git remote add origin https://github.com/lalithdev/2400031810_Skill_In_Lab.git
+git push -u origin main
